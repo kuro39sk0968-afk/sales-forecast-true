@@ -31,7 +31,7 @@ streamlit run app.py
 - `forecast_engine.py` : LightGBM学習および予測エンジン
 - `requirements.txt` : 依存パッケージ一覧
 - `1_需要予測Webアプリ概要書_tamori.pdf` 等 : 企画・画面設計資料
-- sales-forecast-true/
+- `sales-forecast-true/
 ├── app.py                               # StreamlitによるダッシュボードUI
 ├── forecast_engine.py                   # LightGBM学習・予測ロジック（特徴量生成・検証）
 ├── requirements.txt                     # 依存ライブラリ一覧
